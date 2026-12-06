@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Woche ab 07.12. · Holiday plans · English Club 8</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/quiz2.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <a class="crumb" href="../">← Alle Wochen</a>
+    <div class="brand">
+      <div class="logo date">07.12</div>
+      <div><p class="when">Woche ab Montag, 07.12.</p><h1>Holiday plans</h1><p>Unit 2 · going to · Vokabelblatt 10 · British &amp; American English</p></div>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section id="menu">
+    <div class="label">Selbsttest – wähle deine Stufe</div>
+    <p class="hint" style="margin:6px 0 14px">Diese Woche geht es um Pläne mit going to (I’m going to … · Are you going to …?), die Vokabeln von Blatt 10 (S. 180–181) mit British und American English und die Verben give, hold, run, sit, wear und think. Fang bei ★ an. Viele Aufgaben haben mehrere Teile: Fülle alles aus und tippe dann auf „Prüfen“. Bei einem Fehler darfst du es nochmal versuchen. Für das Rollenspiel brauchst du Kopfhörer.</p>
+    <div class="levels" id="levels"></div>
+
+    <h2 id="cloze-sec">✍️ Einsetzübung – 10 Lücken</h2>
+    <div class="card">
+      <p class="hint" style="margin:0 0 12px">So wie bei englisch-hilfen.de: Fülle alle Lücken aus und tippe dann auf <b>Auswerten</b>. Du siehst sofort, wie viele richtig sind – und bei Fehlern die Lösung.</p>
+      <div id="cloze"></div>
+    </div>
+
+    <h2 id="rp-sec">🎭 Rollenspiel: Sofia plans Mason’s visit</h2>
+    <div class="card">
+      <p class="hint" style="margin:0 0 12px">Komplettes Rollenspiel in 6 Runden: Sofia erzählt dir, was sie mit Mason in Florida vorhat, und fragt nach deinen Plänen. Hör genau zu und antworte mit going to. Kopfhörer auf!</p>
+      <div class="info"><table><tr><th>Redemittel</th></tr><tr><td>What are you going to do …? – I’m going to … / I’m not going to …</td></tr><tr><td>Are you going to …? – Yes, I am. / No, I’m not.</td></tr><tr><td>That sounds great! · Lucky you! · Have a great vacation!</td></tr></table></div>
+      <ol class="steps">
+        <li>Tippe auf 🔊, hör Sofia zu und antworte.</li>
+        <li>Nimm deine Antwort auf (●) und hör sie dir an (▶).</li>
+        <li>Vergleiche mit der Musterantwort und tippe auf „Weiter“.</li>
+        <li>Ohne Aufnahme: Sprich zuerst selbst laut – nur als Hilfe kannst du dir die Antwortmöglichkeiten anzeigen lassen.</li>
+        <li>Denk an die Form: am / is / are + going to + Grundform.</li>
+        <li>Nach der letzten Runde siehst du den ganzen Dialog.</li>
+      </ol>
+      <div id="roleplay"></div>
+    </div>
+
+    <h2>Merke dir</h2>
+    <div class="card">
+      <p style="margin:0 0 8px"><b>going to-future:</b> Pläne und Absichten · <b>am / is / are + going to + Grundform</b> · I’m going to visit Sofia. · She’s going to come to the airport.</p>
+      <p style="margin:0 0 8px"><b>Verneinung:</b> I’m not going to … · He isn’t going to … · They aren’t going to … · <b>Frage:</b> Are you going to fly alone? – Yes, I am. / No, I’m not.</p>
+      <p style="margin:0 0 8px"><b>British / American English:</b> holiday – vacation · film – movie · biscuit – cookie · maths – math · colour – color · favourite – favorite · neighbour – neighbor · harbour – harbor</p>
+      <p style="margin:0"><b>Verben der Woche:</b> give – gave – given · hold – held – held · run – ran – run · sit – sat – sat · wear – wore – worn · think – thought – thought</p>
+    </div>
+
+    <h2>Noch mehr üben</h2>
+    <div class="links">
+      <a class="ext" href="https://www.englisch-hilfen.de/uebungen/fragen/going_to_future.htm" target="_blank" rel="noopener">
+        <span class="ico">🎯</span><span><b>going to-future: Fragen <span class="tag mid">★★</span></b><small>Übung von englisch-hilfen.de zu Fragen mit going to.</small></span></a>
+      <a class="ext" href="https://www.englisch-hilfen.de/exercises_list/alle_grammar.htm" target="_blank" rel="noopener">
+        <span class="ico">📚</span><span><b>Alle Grammatik-Übungen – Übersicht <span class="tag mid">★★</span></b><small>Die ganze Liste von englisch-hilfen.de: Such dir selbst eine Übung zu einem Thema aus.</small></span></a>
+    </div>
+  </section>
+
+  <section id="quiz" hidden>
+    <div class="progress"><span id="bar"></span></div>
+    <div class="card" id="card"></div>
+    <div class="actions"><button class="btn secondary" id="stop">← Zur Auswahl</button></div>
+  </section>
+
+  <p class="foot">English Club 8 · Kein Login · keine Werbung · es werden keine Daten verschickt. Aufnahmen bleiben nur kurz auf dem Tablet und werden nicht gespeichert.</p>
+</main>
+<script>
+window.QUIZ = { id: "2026-12-07", choiceTip: "going to: am / is / are + going to + Grundform. I → am · he / she / it → is · we / you / they → are.", levels: [
+
+  // ================= ★ BASIS =================
+  { name: "Basis", stars: 1, desc: "Wörter und Formen erkennen: Vokabelblatt 10, BE/AE, am/is/are, Verben", tasks: [
+    { type: "multi", tag: "Vokabeln", title: "Vokabel-Check Blatt 10",
+      q: "Schreib das englische Wort.",
+      hint: "Alle Wörter stehen auf Vokabelblatt 10 (Buch S. 180–181).",
+      why: "journey · rocket · lazy · explore · straight",
+      items: [
+        { kind: "type", label: "die Reise", answers: ["journey"], why: "journey = Reise", hint: "Sieben Buchstaben, beginnt mit j.", tip: "j…y" },
+        { kind: "type", label: "die Rakete", answers: ["rocket"], why: "rocket = Rakete", hint: "Sechs Buchstaben, mit ck.", tip: "r…t" },
+        { kind: "type", label: "faul", answers: ["lazy"], why: "lazy = faul", hint: "Vier Buchstaben, mit z.", tip: "l…y" },
+        { kind: "type", label: "erforschen, erkunden", answers: ["explore"], why: "(to) explore = erkunden", hint: "Beginnt mit ex.", tip: "e…e" },
+        { kind: "type", label: "direkt, gleich; gerade", answers: ["straight"], why: "straight – das gh spricht man nicht.", hint: "Acht Buchstaben, mit gh.", tip: "s…t" },
+      ] },
+
+    { type: "multi", tag: "BE / AE", title: "British or American?",
+      q: "Welches Wort sagen die Amerikaner?",
+      hint: "Der Kasten steht im Buch auf S. 181.",
+      why: "holiday – vacation · film – movie · biscuit – cookie · maths – math · colour – color",
+      items: [
+        { kind: "choice", keep: true, label: "holiday (BE)", options: ["vacation", "journey", "weekend"], answer: "vacation", why: "AE: vacation", hint: "Mason sagt es auf S. 44." },
+        { kind: "choice", keep: true, label: "film (BE)", options: ["movie", "cinema", "show"], answer: "movie", why: "AE: movie", hint: "Fünf Buchstaben." },
+        { kind: "choice", keep: true, label: "biscuit (BE)", options: ["cookie", "cake", "candy"], answer: "cookie", why: "AE: cookie", hint: "Süß und rund." },
+        { kind: "choice", keep: true, label: "maths (BE)", options: ["math", "mathe", "mathematic"], answer: "math", why: "AE: math – ohne s", hint: "Ein Buchstabe weniger." },
+        { kind: "choice", keep: true, label: "colour (BE)", options: ["color", "coulor", "colur"], answer: "color", why: "AE: color – ohne u", hint: "Im AE fällt das u weg." },
+      ] },
+
+    { type: "multi", tag: "going to", title: "am, is or are?",
+      q: "Welche Form von be passt?",
+      hint: "I → am · he / she / it → is · we / you / they → are",
+      why: "I am · Sofia is · we are · my moms are · the plane is",
+      items: [
+        { kind: "choice", keep: true, label: "I ___ going to visit my cousin.", options: ["am", "is", "are"], answer: "am", why: "I → am", hint: "I …" },
+        { kind: "choice", keep: true, label: "Sofia ___ going to meet Mason at the airport.", options: ["am", "is", "are"], answer: "is", why: "Sofia = she → is", hint: "she …" },
+        { kind: "choice", keep: true, label: "We ___ going to explore the Florida Keys.", options: ["am", "is", "are"], answer: "are", why: "we → are", hint: "we …" },
+        { kind: "choice", keep: true, label: "My moms ___ going to stay in Anchorage.", options: ["am", "is", "are"], answer: "are", why: "my moms = they → are", hint: "they …" },
+        { kind: "choice", keep: true, label: "The plane ___ going to leave at 10.30 pm.", options: ["am", "is", "are"], answer: "is", why: "the plane = it → is", hint: "it …" },
+      ] },
+
+    { type: "multi", tag: "Irregular verbs", title: "Verben der Woche",
+      q: "Trag die 2. Form (simple past) ein.",
+      hint: "Die Liste steht im Buch, S. 236–237.",
+      why: "give – gave · hold – held · run – ran · sit – sat · wear – wore · think – thought",
+      items: [
+        { kind: "type", label: "give →", answers: ["gave"], why: "give – gave – given", hint: "Vier Buchstaben.", tip: "g…e" },
+        { kind: "type", label: "hold →", answers: ["held"], why: "hold – held – held", hint: "Vier Buchstaben.", tip: "h…d" },
+        { kind: "type", label: "run →", answers: ["ran"], why: "run – ran – run", hint: "Drei Buchstaben.", tip: "r…n" },
+        { kind: "type", label: "sit →", answers: ["sat"], why: "sit – sat – sat", hint: "Drei Buchstaben.", tip: "s…t" },
+        { kind: "type", label: "wear →", answers: ["wore"], why: "wear – wore – worn", hint: "Vier Buchstaben.", tip: "w…e" },
+        { kind: "type", label: "think →", answers: ["thought"], why: "think – thought – thought", hint: "Mit ough.", tip: "t…t" },
+      ] },
+  ]},
+
+  // ================= ★★ AUFBAU =================
+  { name: "Aufbau", stars: 2, desc: "Anwenden: Sätze bauen, Vokabeln im Satz, Dialog, Hören", tasks: [
+    { type: "multi", tag: "Satzbau", title: "Sätze bauen",
+      q: "Tippe die Wörter in der richtigen Reihenfolge an.",
+      hint: "Tippe ein Wort noch einmal an, um es zurückzulegen.",
+      why: "am / is / are + going to + Grundform",
+      items: [
+        { kind: "build", label: "Ich werde meine Cousine in Florida besuchen.", sentence: "I am going to visit my cousin in Florida.", why: "I am going to + visit.", tip: "Beginne mit „I am …“." },
+        { kind: "build", label: "Meine Mütter werden nicht mitkommen.", sentence: "My moms are not going to come with me.", why: "Verneinung: are not going to.", tip: "Beginne mit „My moms …“." },
+        { kind: "build", label: "Wirst du allein fliegen?", sentence: "Are you going to fly alone?", why: "Frage: Are you going to …?", tip: "Beginne mit „Are …“." },
+        { kind: "build", label: "Es wird einen Raketenstart geben.", sentence: "There is going to be a rocket launch.", why: "There is going to be …", tip: "Beginne mit „There …“." },
+      ] },
+
+    { type: "multi", tag: "Vokabeln", title: "Vokabeln im Satz",
+      q: "Welches Wort von Vokabelblatt 10 passt?",
+      hint: "Alle Wörter stehen auf Vokabelblatt 10 (S. 180–181).",
+      why: "journey · launch · lazy · straight · favorite",
+      items: [
+        { kind: "type", label: "Bye, Mason! Safe ___!", answers: ["journey"], why: "Safe journey! = Gute Reise!", hint: "Reise.", tip: "j…y" },
+        { kind: "type", label: "On Tuesday there’s going to be a rocket ___.", answers: ["launch"], why: "rocket launch = Raketenstart", hint: "Sechs Buchstaben.", tip: "l…h" },
+        { kind: "type", label: "I got up at 12 and stayed on the sofa. I was very ___.", answers: ["lazy"], why: "lazy = faul", hint: "Mit z.", tip: "l…y" },
+        { kind: "type", label: "After the airport we’re going to drive ___ to the beach.", answers: ["straight"], why: "straight = direkt", hint: "Mit gh.", tip: "s…t" },
+        { kind: "type", label: "Blue is my ___ color. (AE)", answers: ["favorite"], why: "AE: favorite · BE: favourite", hint: "Amerikanisch: ohne u.", tip: "f…e" },
+      ] },
+
+    { type: "order", tag: "Dialog", title: "Holiday plans",
+      q: "Bring den Dialog in die richtige Reihenfolge.",
+      hint: "Tippe auf ▲ und ▼, um eine Zeile zu verschieben. A = a friend · B = Mason",
+      names: ["Friend", "Mason"],
+      why: "Frage mit going to, Kurzantwort, dann Details.",
+      lines: [
+        { who: "A", text: "Hi Mason! What are you going to do on your vacation?" },
+        { who: "B", text: "I’m going to visit my cousin Sofia in Florida." },
+        { who: "A", text: "Cool! Are your moms going to come with you?" },
+        { who: "B", text: "No, they aren’t. They’re going to stay in Anchorage." },
+        { who: "A", text: "Is Sofia going to meet you at the airport?" },
+        { who: "B", text: "Yes, she is. She’s going to come with her dad." },
+      ] },
+
+    { type: "multi", tag: "Listen 🎧", title: "Hör zu",
+      q: "Hör die Sätze und beantworte die Fragen. Kopfhörer auf!",
+      hint: "Tippe auf 🔊, so oft du willst.",
+      why: "isn’t going to · Yes, I am. · explore · vacation",
+      items: [
+        { kind: "choice", keep: true, say: "Mason isn't going to meet Sofia in New York.", label: "Ist es ein Plan oder kein Plan?", options: ["kein Plan (isn’t going to)", "ein Plan (is going to)"], answer: "kein Plan (isn’t going to)", why: "isn’t going to = Verneinung.", hint: "Hör auf „isn’t“." },
+        { kind: "choice", keep: true, say: "Are you going to go scuba-diving? Yes, I am.", label: "Wie lautet die Kurzantwort?", options: ["Yes, I am.", "Yes, I do.", "Yes, I going."], answer: "Yes, I am.", why: "Are you …? – Yes, I am.", hint: "Mit am." },
+        { kind: "choice", keep: true, say: "We're going to explore the islands.", label: "Was haben sie vor?", options: ["die Inseln erkunden", "auf den Inseln schlafen", "die Inseln verlassen"], answer: "die Inseln erkunden", why: "explore = erkunden.", hint: "explore" },
+        { kind: "type", say: "What are you going to do on your vacation?", label: "Welches amerikanische Wort für „Urlaub“ hörst du? Tippe es.", answers: ["vacation"], why: "vacation (AE) = holiday (BE).", hint: "Beginnt mit v." },
+      ] },
+  ]},
+
+  // ================= ★★★ PROFI =================
+  { name: "Profi", stars: 3, desc: "Produzieren: Fehler finden, Fragen bilden, Florida-Fakten", tasks: [
+    { type: "multi", tag: "Fehler-Detektiv", title: "Fehler-Detektiv",
+      q: "In jedem Satz ist ein Fehler. Schreib nur das richtige Wort.",
+      hint: "Beispiel: „I going to swim.“ → du schreibst „am“ (I am going to swim).",
+      why: "is · visit · aren’t · are · straight",
+      items: [
+        { kind: "type", label: "Sofia are going to show Mason Miami.", answers: ["is"], why: "Sofia = she → is", hint: "she …", tip: "i…" },
+        { kind: "type", label: "I’m going to visited my cousin.", answers: ["visit"], why: "going to + Grundform: visit", hint: "Grundform ohne -ed.", tip: "v…t" },
+        { kind: "type", label: "My moms isn’t going to come with me.", answers: ["aren't", "aren’t", "are not"], why: "my moms = they → aren’t", hint: "they …", tip: "a…t" },
+        { kind: "type", label: "What is you going to do on your vacation?", answers: ["are"], why: "you → are", hint: "you …", tip: "a…" },
+        { kind: "type", label: "We’re going to drive strait to the beach.", answers: ["straight"], why: "straight – mit gh", hint: "Acht Buchstaben.", tip: "s…t" },
+      ] },
+
+    { type: "multi", tag: "Fragen", title: "Frag nach Plänen",
+      q: "Ergänze das fehlende Wort in der Frage oder Antwort.",
+      hint: "Fragen: Are / Is + Person + going to …? · Kurzantwort mit am / is / are.",
+      why: "Is · are · isn’t · Are · am",
+      items: [
+        { kind: "type", label: "___ Mason going to fly alone? – Yes, he is.", answers: ["Is", "is"], why: "Mason = he → Is", hint: "Großgeschrieben am Satzanfang.", tip: "I…" },
+        { kind: "type", label: "What ___ they going to do in Miami?", answers: ["are"], why: "they → are", hint: "they …", tip: "a…" },
+        { kind: "type", label: "Is Sofia going to go to New York? – No, she ___.", answers: ["isn't", "isn’t", "is not"], why: "No, she isn’t.", hint: "Verneinte Kurzantwort.", tip: "i…t" },
+        { kind: "type", label: "___ you going to watch the rocket launch?", answers: ["Are", "are"], why: "you → Are", hint: "Großgeschrieben am Satzanfang.", tip: "A…" },
+        { kind: "type", label: "Are you going to have a lazy weekend? – Yes, I ___.", answers: ["am"], why: "Yes, I am.", hint: "I …", tip: "a…" },
+      ] },
+
+    { type: "multi", tag: "Florida-Fakten", title: "The Keys and the Space Coast",
+      q: "Tippe auf die richtige Antwort (AB II).",
+      hint: "Sofia und Mason fahren in die Florida Keys und nach Cape Canaveral.",
+      why: "about 1,700 · Key West · 1969 · 321 · Florida Reef",
+      items: [
+        { kind: "choice", keep: true, label: "How many islands are there in the Florida Keys?", options: ["about 1,700", "about 17", "about 170,000"], answer: "about 1,700", why: "Etwa 1.700 kleine Inseln.", hint: "Sehr viele kleine Inseln." },
+        { kind: "choice", keep: true, label: "Which city is only 90 miles from Cuba?", options: ["Key West", "Miami", "Orlando"], answer: "Key West", why: "Key West ist nur 90 Meilen von Kuba entfernt.", hint: "Am Ende der Keys." },
+        { kind: "choice", keep: true, label: "In which year did Apollo 11 fly to the Moon?", options: ["1969", "1981", "2011"], answer: "1969", why: "Apollo 11 startete 1969.", hint: "Vor fast 60 Jahren." },
+        { kind: "choice", keep: true, label: "The phone area code of the Space Coast is …", options: ["321", "123", "911"], answer: "321", why: "321 – wie ein Countdown.", hint: "Countdown!" },
+        { kind: "choice", keep: true, label: "What is the Florida Reef?", options: ["a living coral reef", "a long bridge", "a rocket"], answer: "a living coral reef", why: "Das einzige lebende Korallen-Barriereriff der USA (Festland).", hint: "Unter Wasser." },
+      ] },
+  ]},
+]};
+
+// Einsetzübung im Stil von englisch-hilfen.de
+window.CLOZE = { mount: "#cloze", items: [
+  { before: "I", after: "going to visit my cousin in Florida.", answers: ["am", "'m", "’m"], show: "am", why: "I → am" },
+  { before: "Sofia", after: "going to meet Mason at the airport.", answers: ["is", "'s", "’s"], show: "is", why: "she → is" },
+  { before: "My moms", after: "going to come with me. (not)", answers: ["aren't", "aren’t", "are not"], show: "aren’t", why: "they → aren’t" },
+  { before: "", after: "you going to fly alone?", answers: ["Are", "are"], show: "Are", why: "Frage: Are you going to …?" },
+  { before: "We’re going to", after: "the Florida Keys. (erkunden)", answers: ["explore"], show: "explore", why: "explore = erkunden" },
+  { before: "On Tuesday there’s going to be a rocket", after: ".", answers: ["launch"], show: "launch", why: "rocket launch = Raketenstart" },
+  { before: "Bye, Mason! Safe", after: "!", answers: ["journey"], show: "journey", why: "Safe journey! = Gute Reise!" },
+  { before: "In America they say vacation, in Britain they say", after: ".", answers: ["holiday"], show: "holiday", why: "BE: holiday · AE: vacation" },
+  { before: "Yesterday Sofia", after: "(wear) her blue dress.", answers: ["wore"], show: "wore", why: "wear – wore – worn" },
+  { before: "Mason", after: "(give) Sofia a present.", answers: ["gave"], show: "gave", why: "give – gave – given" },
+]};
+
+// Komplettes Rollenspiel (Sofia und du)
+window.ROLEPLAY = { mount: "#roleplay", role: "Sofia", icon: "👧", audioDir: "../assets/audio/roleplay-sofia/", audioOther: "sofia", audioYou: "du", turns: [
+  { say: "Hi! Guess what? My cousin Mason is going to visit me next week!", hint: "Reagiere und frag, was sie vorhaben.", model: "That's great! What are you going to do?", options: ["I'm going to visit my grandma.", "Mason lives in Alaska."] },
+  { say: "On the weekend we're going to explore the Florida Keys. And what are you going to do on the weekend?", hint: "Erzähl von deinem Plan mit I'm going to.", model: "I'm going to have a lazy weekend. I'm going to sleep until eleven.", options: ["Yes, I am.", "Last weekend I played football."] },
+  { say: "Ha! Lucky you! Are you going to meet your friends?", hint: "Kurzantwort und ein Detail.", model: "Yes, I am. We're going to watch a movie.", options: ["Yes, I do. I meet them.", "No, they aren't."] },
+  { say: "Cool! On Tuesday there's going to be a rocket launch at Cape Canaveral. We're going to watch it!", hint: "Reagiere und stell eine Frage mit going to.", model: "Wow! Is your mom going to drive you there?", options: ["I watched a movie yesterday.", "Rockets are very big."] },
+  { say: "Yes, she is. Are you going to do anything special in the Christmas holidays?", hint: "Erzähl von deinen Ferienplänen.", model: "Yes, I am. I'm going to visit my cousins in Hamburg.", options: ["Yes, I do. I go to Hamburg.", "No, she isn't."] },
+  { say: "That sounds great! Have a great vacation!", hint: "Bedank dich und verabschiede dich.", model: "Thanks, you too! Have fun with Mason!", options: ["Yes, I am going.", "I'm sorry, I'm late."] },
+]};
+</script>
+<script src="../assets/quiz2.js"></script>
+<script src="../assets/cloze.js"></script>
+<script src="../assets/roleplay.js"></script>
+</body>
+</html>
