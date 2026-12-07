@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Woche ab 14.12. · At the airport · English Club 8</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/quiz2.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <a class="crumb" href="../">← Alle Wochen</a>
+    <div class="brand">
+      <div class="logo date">14.12</div>
+      <div><p class="when">Woche ab Montag, 14.12.</p><h1>At the airport</h1><p>Unit 2 · Adverbs · Vokabelblatt 11 · Airports and stations</p></div>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section id="menu">
+    <div class="label">Selbsttest – wähle deine Stufe</div>
+    <p class="hint" style="margin:6px 0 14px">Diese Woche geht es um Adverbien (Wie tut jemand etwas? slowly, carefully, well …), die Vokabeln von Blatt 11 (S. 181–182) rund um Flughafen und Bahnhof und die Verben bring, forget, keep, lose, put und send. Fang bei ★ an. Viele Aufgaben haben mehrere Teile: Fülle alles aus und tippe dann auf „Prüfen“. Bei einem Fehler darfst du es nochmal versuchen. Für das Rollenspiel brauchst du Kopfhörer.</p>
+    <div class="levels" id="levels"></div>
+
+    <h2 id="cloze-sec">✍️ Einsetzübung – 10 Lücken</h2>
+    <div class="card">
+      <p class="hint" style="margin:0 0 12px">So wie bei englisch-hilfen.de: Fülle alle Lücken aus und tippe dann auf <b>Auswerten</b>. Du siehst sofort, wie viele richtig sind – und bei Fehlern die Lösung.</p>
+      <div id="cloze"></div>
+    </div>
+
+    <h2 id="rp-sec">🎭 Rollenspiel: At the security check</h2>
+    <div class="card">
+      <p class="hint" style="margin:0 0 12px">Komplettes Rollenspiel in 6 Runden: Du bist am Flughafen in Anchorage und willst nach Miami fliegen. Der Security officer stellt dir Fragen. Hör genau zu und antworte. Kopfhörer auf!</p>
+      <div class="info"><table><tr><th>Redemittel</th></tr><tr><td>Here it is. · I’m flying to … · I’m going to visit …</td></tr><tr><td>Only one. / Two. · Yes, I did. · No, there aren’t.</td></tr><tr><td>Thank you! · Goodbye! · Which gate is it for the flight to …?</td></tr></table></div>
+      <ol class="steps">
+        <li>Tippe auf 🔊, hör dem Security officer zu und antworte.</li>
+        <li>Nimm deine Antwort auf (●) und hör sie dir an (▶).</li>
+        <li>Vergleiche mit der Musterantwort und tippe auf „Weiter“.</li>
+        <li>Ohne Aufnahme: Sprich zuerst selbst laut – nur als Hilfe kannst du dir die Antwortmöglichkeiten anzeigen lassen.</li>
+        <li>Antworte kurz und höflich – so wie im Dialog-AB.</li>
+        <li>Nach der letzten Runde siehst du den ganzen Dialog.</li>
+      </ol>
+      <div id="roleplay"></div>
+    </div>
+
+    <h2>Merke dir</h2>
+    <div class="card">
+      <p style="margin:0 0 8px"><b>Adverbien</b> sagen, <b>wie</b> jemand etwas tut: Adjektiv + <b>-ly</b> · slow → slowly · careful → carefully · Mr Miller reads slowly.</p>
+      <p style="margin:0 0 8px"><b>Schreibung:</b> happy → happily · angry → angrily · <b>Ausnahmen:</b> good → well · hard → hard · <b>Adjektiv oder Adverb?</b> a careful driver – drive carefully</p>
+      <p style="margin:0 0 8px"><b>At the airport:</b> Which way is it for departures? · May I see your boarding pass, please? · Are there any liquids in it? · Which gate is it for the flight to …?</p>
+      <p style="margin:0"><b>Verben der Woche:</b> bring – brought – brought · forget – forgot – forgotten · keep – kept – kept · lose – lost – lost · put – put – put · send – sent – sent</p>
+    </div>
+
+    <h2>Noch mehr üben</h2>
+    <div class="links">
+      <a class="ext" href="https://www.englisch-hilfen.de/uebungen/adjektive_adverbien/adverbien_bildung.htm" target="_blank" rel="noopener">
+        <span class="ico">🎯</span><span><b>Adverbien bilden <span class="tag">★</span></b><small>Übung von englisch-hilfen.de: Mach aus dem Adjektiv ein Adverb.</small></span></a>
+      <a class="ext" href="https://www.englisch-hilfen.de/uebungen/adjektive_adverbien/adjektiv_adverb.htm" target="_blank" rel="noopener">
+        <span class="ico">🎯</span><span><b>Adjektiv oder Adverb? <span class="tag mid">★★</span></b><small>Übung von englisch-hilfen.de: Entscheide, was in den Satz passt.</small></span></a>
+    </div>
+  </section>
+
+  <section id="quiz" hidden>
+    <div class="progress"><span id="bar"></span></div>
+    <div class="card" id="card"></div>
+    <div class="actions"><button class="btn secondary" id="stop">← Zur Auswahl</button></div>
+  </section>
+
+  <p class="foot">English Club 8 · Kein Login · keine Werbung · es werden keine Daten verschickt. Aufnahmen bleiben nur kurz auf dem Tablet und werden nicht gespeichert.</p>
+</main>
+<script>
+window.QUIZ = { id: "2026-12-14", choiceTip: "Adverb = Adjektiv + -ly (slow → slowly). Ausnahmen: good → well, hard → hard. Adjektiv beim Nomen, Adverb beim Verb.", levels: [
+
+  // ================= ★ BASIS =================
+  { name: "Basis", stars: 1, desc: "Wörter und Formen erkennen: Vokabelblatt 11, Adverbien, Verben", tasks: [
+    { type: "multi", tag: "Vokabeln", title: "At the airport",
+      q: "Schreib das englische Wort.",
+      hint: "Alle Wörter stehen auf Vokabelblatt 11 (Buch S. 181–182).",
+      why: "departure · arrival · church · gate · liquid",
+      items: [
+        { kind: "type", label: "der Abflug, die Abfahrt", answers: ["departure"], why: "departure = Abflug", hint: "Neun Buchstaben, beginnt mit d.", tip: "d…e" },
+        { kind: "type", label: "die Ankunft", answers: ["arrival"], why: "arrival = Ankunft", hint: "Mit rr.", tip: "a…l" },
+        { kind: "type", label: "die Kirche", answers: ["church"], why: "church = Kirche", hint: "Zweimal ch.", tip: "c…h" },
+        { kind: "type", label: "der Flugsteig", answers: ["gate"], why: "gate = Flugsteig", hint: "Vier Buchstaben.", tip: "g…e" },
+        { kind: "type", label: "die Flüssigkeit", answers: ["liquid"], why: "liquid = Flüssigkeit", hint: "Mit qu.", tip: "l…d" },
+      ] },
+
+    { type: "multi", tag: "Adverbien", title: "Adjektiv → Adverb",
+      q: "Welches Adverb gehört zum Adjektiv?",
+      hint: "Meist + -ly. Achtung: y → ily · good → well · hard → hard",
+      why: "slowly · happily · well · hard · carefully",
+      items: [
+        { kind: "choice", keep: true, label: "slow →", options: ["slowly", "slowely", "slow"], answer: "slowly", why: "slow + ly", hint: "Einfach -ly anhängen." },
+        { kind: "choice", keep: true, label: "happy →", options: ["happily", "happyly", "happly"], answer: "happily", why: "y → ily", hint: "Aus y wird i." },
+        { kind: "choice", keep: true, label: "good →", options: ["well", "goodly", "good"], answer: "well", why: "Ausnahme: good → well", hint: "Ausnahme!" },
+        { kind: "choice", keep: true, label: "hard →", options: ["hard", "hardly", "hardily"], answer: "hard", why: "Ausnahme: hard → hard", hint: "Bleibt gleich." },
+        { kind: "choice", keep: true, label: "careful →", options: ["carefully", "carefuly", "carefull"], answer: "carefully", why: "careful + ly = carefully (zwei l)", hint: "Zwei l." },
+      ] },
+
+    { type: "multi", tag: "Adjektiv oder Adverb?", title: "Was passt?",
+      q: "Adjektiv oder Adverb? Tippe auf die richtige Form.",
+      hint: "Beim Nomen: Adjektiv (a slow car). Beim Verb: Adverb (he drives slowly).",
+      why: "Adverb beim Verb, Adjektiv beim Nomen",
+      items: [
+        { kind: "choice", keep: true, label: "Mr Miller reads ___.", options: ["slowly", "slow"], answer: "slowly", why: "reads → wie? slowly", hint: "Wie liest er?" },
+        { kind: "choice", keep: true, label: "Lara is a ___ driver.", options: ["dangerous", "dangerously"], answer: "dangerous", why: "driver = Nomen → Adjektiv", hint: "Vor dem Nomen." },
+        { kind: "choice", keep: true, label: "My friends and I sing ___.", options: ["loudly", "loud"], answer: "loudly", why: "sing → wie? loudly", hint: "Wie singen sie?" },
+        { kind: "choice", keep: true, label: "Paul is ___ before take-off.", options: ["nervous", "nervously"], answer: "nervous", why: "is + Adjektiv", hint: "Nach is: Adjektiv." },
+      ] },
+
+    { type: "multi", tag: "Verben", title: "Verben der Woche",
+      q: "Trag die 2. Form (simple past) ein.",
+      hint: "Die Liste steht im Buch, S. 236–237.",
+      why: "brought · forgot · kept · lost · put · sent",
+      items: [
+        { kind: "type", label: "bring →", answers: ["brought"], why: "bring – brought – brought", hint: "Mit ough.", tip: "b…t" },
+        { kind: "type", label: "forget →", answers: ["forgot"], why: "forget – forgot – forgotten", hint: "Sechs Buchstaben.", tip: "f…t" },
+        { kind: "type", label: "keep →", answers: ["kept"], why: "keep – kept – kept", hint: "Vier Buchstaben.", tip: "k…t" },
+        { kind: "type", label: "lose →", answers: ["lost"], why: "lose – lost – lost", hint: "Vier Buchstaben.", tip: "l…t" },
+        { kind: "type", label: "put →", answers: ["put"], why: "put – put – put", hint: "Bleibt gleich.", tip: "p…t" },
+        { kind: "type", label: "send →", answers: ["sent"], why: "send – sent – sent", hint: "d wird zu t.", tip: "s…t" },
+      ] },
+  ]},
+
+  // ================= ★★ AUFBAU =================
+  { name: "Aufbau", stars: 2, desc: "Anwenden: Sätze bauen, Vokabeln im Satz, Dialog, Hören", tasks: [
+    { type: "multi", tag: "Satzbau", title: "Sätze bauen",
+      q: "Tippe die Wörter in der richtigen Reihenfolge an.",
+      hint: "Tippe ein Wort noch einmal an, um es zurückzulegen.",
+      why: "Das Adverb steht meist nach dem Verb.",
+      items: [
+        { kind: "build", label: "Entschuldigung, wo geht es zum Abflug?", sentence: "Excuse me, which way is it for departures?", why: "Which way is it for …?", tip: "Beginne mit „Excuse me, …“." },
+        { kind: "build", label: "Lara fährt gefährlich.", sentence: "Lara drives dangerously.", why: "Adverb nach dem Verb.", tip: "Beginne mit „Lara …“." },
+        { kind: "build", label: "Paul wartete nervös auf den Start.", sentence: "Paul waited nervously for take-off.", why: "waited nervously", tip: "Beginne mit „Paul …“." },
+        { kind: "build", label: "Wie viele Taschen hast du?", sentence: "How many bags do you have?", why: "How many …?", tip: "Beginne mit „How …“." },
+      ] },
+
+    { type: "multi", tag: "Vokabeln", title: "Vokabeln im Satz",
+      q: "Welches Wort von Vokabelblatt 11 passt?",
+      hint: "Alle Wörter stehen auf Vokabelblatt 11 (S. 181–182).",
+      why: "gate · liquids · passenger · one-way · area",
+      items: [
+        { kind: "type", label: "Which ___ is it for the flight to Seattle?", answers: ["gate"], why: "gate = Flugsteig", hint: "Flugsteig.", tip: "g…e" },
+        { kind: "type", label: "Are there any ___ in your bag? (Flüssigkeiten)", answers: ["liquids"], why: "liquids = Flüssigkeiten", hint: "Mehrzahl mit s.", tip: "l…s" },
+        { kind: "type", label: "Every ___ needs a boarding pass. (Passagier)", answers: ["passenger"], why: "passenger = Passagier", hint: "Mit ss und g.", tip: "p…r" },
+        { kind: "type", label: "I’d like a ___ ticket to Chicago. (einfach, ohne Rückfahrt)", answers: ["one-way", "one way"], why: "one-way ticket = einfache Fahrkarte", hint: "Zwei Wörter mit Bindestrich.", tip: "o…y" },
+        { kind: "type", label: "From the viewing ___ you can watch the launch.", answers: ["area"], why: "viewing area = Aussichtsbereich", hint: "Vier Buchstaben.", tip: "a…a" },
+      ] },
+
+    { type: "order", tag: "Dialog", title: "At the airport",
+      q: "Bring den Dialog in die richtige Reihenfolge.",
+      hint: "Tippe auf ▲ und ▼, um eine Zeile zu verschieben. A = Mason · B = Security officer",
+      names: ["Mason", "Officer"],
+      why: "Bordkarte zeigen, Fragen zu den Taschen, gute Reise wünschen.",
+      lines: [
+        { who: "B", text: "Good morning. May I see your boarding pass, please?" },
+        { who: "A", text: "Here it is." },
+        { who: "B", text: "How many bags do you have?" },
+        { who: "A", text: "Only one." },
+        { who: "B", text: "Are there any liquids in it?" },
+        { who: "A", text: "No, there aren’t." },
+        { who: "B", text: "Great. Have a good flight!" },
+      ] },
+
+    { type: "multi", tag: "Listen 🎧", title: "Hör zu",
+      q: "Hör die Sätze und beantworte die Fragen. Kopfhörer auf!",
+      hint: "Tippe auf 🔊, so oft du willst.",
+      why: "departures · nervously · 11 · No, there aren’t.",
+      items: [
+        { kind: "choice", keep: true, say: "Excuse me, please. Which way is it for departures?", label: "Wohin will die Person?", options: ["zum Abflug", "zur Ankunft", "zur Kirche"], answer: "zum Abflug", why: "departures = Abflug", hint: "departures" },
+        { kind: "choice", keep: true, say: "Paul waited nervously for take-off.", label: "Wie wartete Paul?", options: ["nervös", "ruhig", "fröhlich"], answer: "nervös", why: "nervously = nervös", hint: "nervously" },
+        { kind: "type", say: "Gate eleven. Go straight on and turn left.", label: "Welches Gate? Tippe die Zahl.", answers: ["11", "eleven"], why: "Gate 11", hint: "Zwischen 10 und 12." },
+        { kind: "choice", keep: true, say: "Are there any liquids in your bag? No, there aren't.", label: "Hat die Person Flüssigkeiten dabei?", options: ["Nein", "Ja"], answer: "Nein", why: "No, there aren’t.", hint: "Hör auf „No“." },
+      ] },
+  ]},
+
+  // ================= ★★★ PROFI =================
+  { name: "Profi", stars: 3, desc: "Produzieren: Fehler finden, Adverbien bilden, Christmas facts", tasks: [
+    { type: "multi", tag: "Fehler-Detektiv", title: "Fehler-Detektiv",
+      q: "In jedem Satz ist ein Fehler. Schreib nur das richtige Wort.",
+      hint: "Beispiel: „She sings loud.“ → du schreibst „loudly“.",
+      why: "Adverb beim Verb · Adjektiv beim Nomen · good → well",
+      items: [
+        { kind: "type", label: "Mr Miller reads slow.", answers: ["slowly"], why: "reads → Adverb: slowly", hint: "Wie liest er?", tip: "s…y" },
+        { kind: "type", label: "She plays tennis very good.", answers: ["well"], why: "good → well", hint: "Ausnahme!", tip: "w…l" },
+        { kind: "type", label: "Lara is a dangerously driver.", answers: ["dangerous"], why: "driver = Nomen → Adjektiv", hint: "Vor dem Nomen.", tip: "d…s" },
+        { kind: "type", label: "The children laughed happyly.", answers: ["happily"], why: "y → ily", hint: "Aus y wird i.", tip: "h…y" },
+        { kind: "type", label: "Walk careful! There’s broken glass.", answers: ["carefully"], why: "walk → Adverb: carefully", hint: "Zwei l.", tip: "c…y" },
+      ] },
+
+    { type: "multi", tag: "Adverbien bilden", title: "Make the adverb",
+      q: "Schreib das Adverb zum Adjektiv in Klammern.",
+      hint: "Meist + -ly · y → ily · good → well · hard → hard",
+      why: "safely · happily · hard · clearly · quickly",
+      items: [
+        { kind: "type", label: "The plane landed ___. (safe)", answers: ["safely"], why: "safe + ly", hint: "safe + ly", tip: "s…y" },
+        { kind: "type", label: "Sofia smiled ___. (happy)", answers: ["happily"], why: "y → ily", hint: "Aus y wird i.", tip: "h…y" },
+        { kind: "type", label: "He worked ___ all day. (hard)", answers: ["hard"], why: "hard → hard", hint: "Ausnahme!", tip: "h…d" },
+        { kind: "type", label: "Please speak ___. (clear)", answers: ["clearly"], why: "clear + ly", hint: "clear + ly", tip: "c…y" },
+        { kind: "type", label: "The rocket moved very ___. (quick)", answers: ["quickly"], why: "quick + ly", hint: "quick + ly", tip: "q…y" },
+      ] },
+
+    { type: "multi", tag: "Christmas facts", title: "Christmas in Alaska and Florida",
+      q: "Lies zuerst: In North Pole, Alaska, the street lights look like candy canes. In Utqiagvik, the northernmost town of the USA, the sun doesn’t rise for about 65 days in winter. In Miami it’s about 25 °C at Christmas. On Christmas Eve (Nochebuena) many Cuban-American families have a big dinner. – Tippe dann auf die richtige Antwort.",
+      hint: "Alaska ist kalt und dunkel, Florida warm.",
+      why: "candy canes · 65 days · 25 °C · Christmas Eve",
+      items: [
+        { kind: "choice", keep: true, label: "In North Pole, Alaska, the street lights look like …", options: ["candy canes", "palm trees", "rockets"], answer: "candy canes", why: "Zuckerstangen", hint: "Rot-weiße Süßigkeit." },
+        { kind: "choice", keep: true, label: "In Utqiagvik the sun doesn’t rise for about …", options: ["65 days", "65 hours", "6 days"], answer: "65 days", why: "Polarnacht: etwa 65 Tage", hint: "Mehr als zwei Monate." },
+        { kind: "choice", keep: true, label: "At Christmas it’s about … in Miami.", options: ["25 °C", "–5 °C", "5 °C"], answer: "25 °C", why: "Miami ist warm.", hint: "Strandwetter!" },
+        { kind: "choice", keep: true, label: "Nochebuena is …", options: ["Christmas Eve", "New Year’s Eve", "a beach"], answer: "Christmas Eve", why: "Nochebuena = Heiligabend", hint: "24. Dezember." },
+      ] },
+  ]},
+]};
+
+// Einsetzübung im Stil von englisch-hilfen.de
+window.CLOZE = { mount: "#cloze", items: [
+  { before: "Mr Miller reads very", after: ". (slow)", answers: ["slowly"], show: "slowly", why: "slow → slowly" },
+  { before: "Maya walked", after: "because there was broken glass. (careful)", answers: ["carefully"], show: "carefully", why: "careful → carefully" },
+  { before: "Sofia plays the guitar really", after: ". (good)", answers: ["well"], show: "well", why: "good → well" },
+  { before: "Excuse me, which way is it for", after: "? (Abflug)", answers: ["departures"], show: "departures", why: "departures = Abflug" },
+  { before: "May I see your boarding", after: ", please?", answers: ["pass"], show: "pass", why: "boarding pass = Bordkarte" },
+  { before: "Are there any", after: "in your bag? (Flüssigkeiten)", answers: ["liquids"], show: "liquids", why: "liquids = Flüssigkeiten" },
+  { before: "Which", after: "is it for the flight to Seattle? (Flugsteig)", answers: ["gate"], show: "gate", why: "gate = Flugsteig" },
+  { before: "Mason", after: "(forget) his phone at home.", answers: ["forgot"], show: "forgot", why: "forget – forgot – forgotten" },
+  { before: "Yesterday I", after: "(lose) my boarding pass!", answers: ["lost"], show: "lost", why: "lose – lost – lost" },
+  { before: "Sofia", after: "(send) Mason a text message.", answers: ["sent"], show: "sent", why: "send – sent – sent" },
+]};
+
+// Komplettes Rollenspiel (Security officer und du)
+window.ROLEPLAY = { mount: "#roleplay", role: "Security officer", icon: "👮", audioDir: "../assets/audio/roleplay-airport/", audioOther: "officer", audioYou: "du", turns: [
+  { say: "Good morning! May I see your boarding pass, please?", hint: "Grüße und gib die Bordkarte.", model: "Good morning! Here it is.", options: ["Yes, I did.", "Which gate is it?"] },
+  { say: "Thank you. Where are you flying today?", hint: "Sag, wohin du fliegst und was du vorhast.", model: "I'm flying to Miami. I'm going to visit my cousin.", options: ["I flew to Miami yesterday.", "Only one."] },
+  { say: "Nice! How many bags do you have?", hint: "Sag, wie viele Taschen du hast.", model: "Only one.", options: ["Yes, I have.", "It's blue."] },
+  { say: "Did you pack it yourself?", hint: "Kurzantwort mit did.", model: "Yes, I did.", options: ["Yes, I do.", "No, I'm not."] },
+  { say: "Are there any liquids in your bag?", hint: "Kurzantwort: keine Flüssigkeiten.", model: "No, there aren't.", options: ["No, I don't.", "Yes, I am."] },
+  { say: "Great. Your gate is twenty-three. Go upstairs and turn right. Have a good flight!", hint: "Bedank dich und verabschiede dich.", model: "Thank you! Goodbye!", options: ["You're welcome.", "Which way is it for arrivals?"] },
+]};
+</script>
+<script src="../assets/quiz2.js"></script>
+<script src="../assets/cloze.js"></script>
+<script src="../assets/roleplay.js"></script>
+</body>
+</html>

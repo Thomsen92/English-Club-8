@@ -8,4 +8,5 @@ window.WEEKS = [
   { id: "2026-11-09", monday: "09.11.", start: "2026-11-07", unit: "Unit 1 · New York", title: "Have you ever been to New York?", topic: "Present perfect oder simple past · Vokabelblatt 7" },
   { id: "2026-11-16", monday: "16.11.", start: "2026-11-14", unit: "Unit 2 · Two states, two families", title: "Alaska or Florida?", topic: "Vokabelblatt 8 · Wordbank 3 · Alaska und Florida" },
   { id: "2026-12-07", monday: "07.12.", start: "2026-12-05", unit: "Unit 2 · Two states, two families", title: "Holiday plans", topic: "going to · Vokabelblatt 10 · British & American English" },
+  { id: "2026-12-14", monday: "14.12.", start: "2026-12-12", unit: "Unit 2 · Two states, two families", title: "At the airport", topic: "Adverbs · Vokabelblatt 11 · Airports and stations" },
 ];
